@@ -1837,13 +1837,21 @@ daily,P-10,01-12-2026,4326,4279,4326,4190.36,223.001,228,68,67.5,0.11069,0.10843
 daily,P-11,01-12-2026,5601,5616,5601,5609.52,226,242,74,74.5,0.104836,0.103084,0,0,0,0,,,,,,,
 daily,SAI-A,01-12-2026,5656,5488,5656,5536,69,72.5,12,7,0.113577,0.105567,2928,2928,6.96,6.96,,,,,,,
 daily,SAI-B,01-12-2026,1923,1719,1923,1732.2,175,160.5,45,40,0.112696,0.112695,0,0,0,0,,,,,,,
-remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: OE - 7 New Holder change work and passi fault 3.05 Hrs idle | Sales: 16sOE - 310 Bags Stock | Turnover: 16sOE - 310 Bags Stock"
-remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Auto coner Errector work so Cops stock  - 42 box  (  240  Kgs ) | Sales: 68sC - 195 Bags & 60sC - 90 Bags Stock | Turnover: 68sC - 195 Bags & 60sC - 90 Bags Stock"
-remarks,P-5,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
+daily,P-5,02-12-2026,4033,4020,4033,3968,57,54,13,8,0.117874,0.110916,6240,6240,14.64,14.64,,,,,,,
+daily,P-6,02-12-2026,6972,6976.19,6972,6912,296.001,298,91,80,0.10498,0.101179,5829,5829,25.9,25.9,,,,,,,
+daily,P-7,02-12-2026,12810,13011,12810,13056,127,125,29,26,0.105,0.097236,16960,16960,31.79,31.79,,,,,,,
+daily,P-9,02-12-2026,11238,11218,11238,11249.28,477,474,153,139,0.117098,0.114582,4536,4536,19.58,19.58,,,,,,,
+daily,P-10,02-12-2026,4326,4272,4326,4305.84,223.001,214,68,71,0.11069,0.106721,4125,0,19.38,0,,,,,,,
+daily,P-11,02-12-2026,5601,5628,5601,5644.4,226,227,74,75,0.104836,0.101634,4536,0,19.73,0,,,,,,,
+daily,SAI-A,02-12-2026,5656,5622,5656,5456,69,68,12,5,0.113577,0.0991,2160,2160,5.16,5.16,,,,,,,
+daily,SAI-B,02-12-2026,1923,1678,1923,1732.2,175,160,45,40,0.112696,0.100455,6048,0,25.76,0,,,,,,,
+remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Oe machine no : 5 ele side Section board change work section no : ( 20,17,12,13,3) ??? | Sales: 16sOE - 310 Bags Stock | Turnover: 16sOE - 310 Bags Stock"
+remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: II& II shift Hand shortage | Sales: 68sC - 215 Bags & 60sC - 110 Bags Stock | Turnover: 68sC - 215 Bags & 60sC - 110 Bags Stock"
+remarks,P-5,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: OE - 5 LHS Rotor belt slippage problem 2.20 Hrs idle | Sales: - | Turnover: -"
 remarks,P-6,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: S?? -  7 ??? ??? s?????? 480  ??? ????. S?? -  17 ??? ???????? ?????? 414 ??? ???? | Sales: - | Turnover: -"
-remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
-remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
-remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg 12 spindle gauge work 220 mints idle | Sales: - | Turnover: -"
-remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
-cotton_stock,,02.12.2026,,,,,,,,,,,,,,,Indian . Cotton,02.12.2026,5517,1130,1200,7847,34.117391,
-cotton_stock,,02.12.2026,,,,,,,,,,,,,,,Import . Cotton,02.12.2026,378,224,2220,2822,85.515152,
+remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 16sOE - 124 Bags Stock | Turnover: 16sOE - 124 Bags Stock"
+remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 62sCC - 65 Box Stock | Turnover: 62sCC - 65 Box Stock"
+remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg -13 spindle gauge work 278 mints idle.. | Sales: 68sC - 124 Bags Stock | Turnover: 68sC - 124 Bags Stock"
+remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 62sCC - 203 Box Stock | Turnover: 62sCC - 203 Box Stock"
+cotton_stock,,03.12.2026,,,,,,,,,,,,,,,Indian . Cotton,03.12.2026,5810,775,750,7335,31.89,
+cotton_stock,,03.12.2026,,,,,,,,,,,,,,,Import . Cotton,03.12.2026,505,74,2220,2799,84.82,
