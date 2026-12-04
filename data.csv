@@ -1845,13 +1845,21 @@ daily,P-10,02-12-2026,4326,4272,4326,4305.84,223.001,214,68,71,0.11069,0.106721,
 daily,P-11,02-12-2026,5601,5628,5601,5644.4,226,227,74,75,0.104836,0.101634,4536,0,19.73,0,,,,,,,
 daily,SAI-A,02-12-2026,5656,5622,5656,5456,69,68,12,5,0.113577,0.0991,2160,2160,5.16,5.16,,,,,,,
 daily,SAI-B,02-12-2026,1923,1678,1923,1732.2,175,160,45,40,0.112696,0.100455,6048,0,25.76,0,,,,,,,
-remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Oe machine no : 5 ele side Section board change work section no : ( 20,17,12,13,3) ??? | Sales: 16sOE - 310 Bags Stock | Turnover: 16sOE - 310 Bags Stock"
-remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: II& II shift Hand shortage | Sales: 68sC - 215 Bags & 60sC - 110 Bags Stock | Turnover: 68sC - 215 Bags & 60sC - 110 Bags Stock"
+daily,P-5,03-12-2026,4033,4073,4033,3952,57,69,13,10,0.117874,0.109459,0,3520,5.38,7.65,,,,,,,
+daily,P-6,03-12-2026,6972,6973.05,6972,6968,296.001,308,91,81,0.10498,0.100266,5141,5141,22.05,22.21,,,,,,,
+daily,P-7,03-12-2026,12810,13034,12810,13056,127,134,29,28,0.105,0.097062,4800,4800,9.07,9.12,,,,,,,
+daily,P-9,03-12-2026,11238,11195,11238,11188.8,477,494,153,144,0.117098,0.114744,16330,16330,70.72,70.8,,,,,,,
+daily,P-10,03-12-2026,4326,4328,4326,4300.36,223.001,228,68,59,0.11069,0.106001,11659,11659,52.91,52.99,,,,,,,
+daily,P-11,03-12-2026,5601,5660,5601,5624.64,226,243.5,74,76,0.104836,0.100074,12020,17237,52.89,75.01,,,,,,,
+daily,SAI-A,03-12-2026,5656,5609,5656,5632,69,74.5,12,6,0.113577,0.099268,2400,960,5.712,2.28,,,,,,,
+daily,SAI-B,03-12-2026,1923,1834,1923,1622.2,175,174,45,35,0.112696,0.100455,0,0,0,0,,,,,,,
+remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 16sOE - 310 Bags Stock | Turnover: 16sOE - 310 Bags Stock"
+remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 68sC - 215 Bags & 60sC - 110 Bags Stock | Turnover: 68sC - 215 Bags & 60sC - 110 Bags Stock"
 remarks,P-5,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: OE - 5 LHS Rotor belt slippage problem 2.20 Hrs idle | Sales: - | Turnover: -"
 remarks,P-6,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: S?? -  7 ??? ??? s?????? 480  ??? ????. S?? -  17 ??? ???????? ?????? 414 ??? ???? | Sales: - | Turnover: -"
-remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 16sOE - 124 Bags Stock | Turnover: 16sOE - 124 Bags Stock"
-remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 62sCC - 65 Box Stock | Turnover: 62sCC - 65 Box Stock"
-remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg -13 spindle gauge work 278 mints idle.. | Sales: 68sC - 124 Bags Stock | Turnover: 68sC - 124 Bags Stock"
-remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 62sCC - 203 Box Stock | Turnover: 62sCC - 203 Box Stock"
+remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 16sOE - 235 Bags Stock | Turnover: 16sOE - 235 Bags Stock"
+remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: M no 40 new tape change+ cots change = 300 mts | Sales: - | Turnover: -"
+remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg -13 spindle gauge work 278 mints idle.. | Sales: - | Turnover: -"
+remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
 cotton_stock,,03.12.2026,,,,,,,,,,,,,,,Indian . Cotton,03.12.2026,5810,775,750,7335,31.89,
 cotton_stock,,03.12.2026,,,,,,,,,,,,,,,Import . Cotton,03.12.2026,505,74,2220,2799,84.82,
