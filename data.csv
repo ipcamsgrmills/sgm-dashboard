@@ -1965,13 +1965,21 @@ daily,P-10,17-12-2026,4326,4267,4326,4184.88,223.001,220,68,60,0.11069,0.107604,
 daily,P-11,17-12-2026,5601,5594,5601,5579.28,226,237,74,67,0.104836,0.103218,6048,2722,26.06688,11.92,,,,,,,
 daily,SAI-A,17-12-2026,5153,5074,5153,4784,69,71,12,8,0.113577,0.10888,0,0,0,0,,,,,,,
 daily,SAI-B,17-12-2026,1923,1865,1923,2078.84,175,158,45,37,0.112696,0.108341,5500,0,25.3,0,,,,,,,
-remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: 16.12.2026 ii shift power II shift Power cut | Sales: - | Turnover: -"
-remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 68sC - 35 Bags & 60sC - 300 Bags Stock | Turnover: 68sC - 35 Bags & 60sC - 300 Bags Stock"
-remarks,P-5,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: 16.12.2026 ii shift power II shift Power cut | Sales: - | Turnover: -"
-remarks,P-6,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: ' | Sales: - | Turnover: -"
-remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: 16.12.2026 ii shift power II shift Power cut | Sales: 16sOE - 120 Bags Stock | Turnover: 16sOE - 120 Bags Stock"
-remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Rf - 2,4 Inverter fault each mc 30min | Sales: - | Turnover: -"
-remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg -  7 Bottom roll change work 431mints idle.. | Sales: - | Turnover: -"
-remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: SPG M/c.11 All ends cut issue - 103 Mins idle | Sales: - | Turnover: -"
-cotton_stock,,18.12.2026,,,,,,,,,,,,,,,Indian . Cotton,18.12.2026,4234,1629,1630,7493,35.511848,
-cotton_stock,,18.12.2026,,,,,,,,,,,,,,,Import . Cotton,18.12.2026,653,661,1337,2651,75.742857,
+daily,P-5,18-12-2026,4033,4103,4033,3888,57,54,13,10,0.117874,0.113728,4800,7856,11.184,17.9,,,,,,,
+daily,P-6,18-12-2026,6968,6968.44,6968,6902,296.001,298,91,85,0.10498,0.104668,4536,6507.28,19.45944,28.72,,,,,,,
+daily,P-7,18-12-2026,12810,12768,12810,12952,127,128,29,28,0.105,0.104648,20160,4800,37.0272,15.39,,,,,,,
+daily,P-9,18-12-2026,11238,11140,11238,11128.32,477,470,153,141,0.117098,0.116535,6048,17690.4,26.0064,76.97,,,,,,,
+daily,P-10,18-12-2026,4348,4220,4348,4245.36,223.001,220,68,61,0.11069,0.106727,3024,4014.4,12.97296,18.18,,,,,,,
+daily,P-11,18-12-2026,5629,5421,5629,5462.96,226,233,74,72,0.104836,0.102988,9072,5896.8,39.9168,26.32,,,,,,,
+daily,SAI-A,18-12-2026,5153,5259,5153,5008,69,69,12,7,0.113577,0.1029,11200,11184,24.224,24.41,,,,,,,
+daily,SAI-B,18-12-2026,1923,1841,1923,1687.96,175,150,45,38,0.112696,0.119881,0,1100,0,5.09,,,,,,,
+remarks,SAI-A,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
+remarks,SAI-B,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: II & III shift Hand shortage | Sales: 68sC - 35 Bags & 60sC - 300 Bags Stock | Turnover: 68sC - 35 Bags & 60sC - 300 Bags Stock"
+remarks,P-5,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
+remarks,P-6,,,,,,,,,,,,,,,,,,,,,,,,"Sales: - | Turnover: -"
+remarks,P-7,,,,,,,,,,,,,,,,,,,,,,,,"Sales: 16sOE - 120 Bags Stock | Turnover: 16sOE - 120 Bags Stock"
+remarks,P-9,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg - 17 Top arm service work -  8 Hrs idle | Sales: - | Turnover: -"
+remarks,P-10,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg -08 bottom roll change work 429mints idle.. | Sales: - | Turnover: -"
+remarks,P-11,,,,,,,,,,,,,,,,,,,,,,,,"Prodn: Spg mc : 20 Off End Gear box shaft service work - 377 mins | Sales: - | Turnover: -"
+cotton_stock,,19.12.2026,,,,,,,,,,,,,,,Indian . Cotton,19.12.2026,3703,986,573,5262,24.938389,
+cotton_stock,,19.12.2026,,,,,,,,,,,,,,,Import . Cotton,19.12.2026,291,662,1337,2290,65.428571,
